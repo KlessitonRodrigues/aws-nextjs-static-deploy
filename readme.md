@@ -50,13 +50,14 @@ export AWS_REGION=us-east-1
 
 The stack name is defined in `src/constants/constants.resources.ts` (`stackName`) and names all resources (`${stackName}-website-bucket`, `${stackName}-distribution`, ...).
 
-The Next.js static export must exist at `appPath` (`src/config/config.app.ts`).
+The Next.js static export of `@apps/next-record-app` must exist at `appPath` (`src/config/config.app.ts`).
 
 ## Commands
 
 ```bash
-yarn cdk-synt    # synthesize the stack
-yarn cdk-deploy  # deploy all stacks
+yarn build:app   # build the Next.js record app static export
+yarn cdk-synt    # build the app and synthesize the stack
+yarn cdk-deploy  # build the app and deploy all stacks
 ```
 
 Destroy: `npx cdk destroy --all`

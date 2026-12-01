@@ -1,4 +1,4 @@
-const stackName = 'translation-api';
+const stackName = 'screen-recorder';
 
 const resources = {
   stackName,

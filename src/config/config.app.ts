@@ -5,9 +5,9 @@ type appConfigType = {
 };
 
 const appConfig: appConfigType = {
-  appName: 'nextjs-website',
+  appName: 'screen-recorder',
   region: process.env.AWS_REGION ?? 'us-east-1',
-  appPath: '../../applications/translation-app/out',
+  appPath: '../../apps/next-record-app/out',
 };
 
 export { appConfig };

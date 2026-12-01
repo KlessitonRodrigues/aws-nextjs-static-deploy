@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "cdk-synt": "cdk synthesize",
-    "cdk-deploy": "cdk deploy --all"
+    "build:app": "yarn workspace @apps/next-record-app build",
+    "cdk-synt": "yarn build:app && cdk synthesize",
+    "cdk-deploy": "yarn build:app && cdk deploy --all"
   },
   "devDependencies": {
     "@trivago/prettier-plugin-sort-imports": "^6.0.2",
